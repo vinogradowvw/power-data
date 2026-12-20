@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Проект
+minio-data/
+logs/
+reports/
+tests/

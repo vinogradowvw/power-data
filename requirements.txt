@@ -1,0 +1,8 @@
+apache-airflow==3.4.1
+holidays
+ipykernel
+matplotlib
+nbconvert
+nbformat
+papermill
+statsmodels

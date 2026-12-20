@@ -1,0 +1,28 @@
+[project]
+name = "power-data"
+version = "0.1.0"
+description = "Внутридневной рынок электроэнергии Калифорнии: сбор, обогащение и обработка данных"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "boto3",
+    "holidays",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
+    "pandas>=3.1",
+    "papermill>=2.7.0",
+    "pyarrow",
+    "python-dotenv",
+    "requests",
+    "statsmodels>=0.15.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
